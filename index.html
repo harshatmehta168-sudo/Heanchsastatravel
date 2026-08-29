@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SastaTravel - affordable India and international tour packages.">
+<title>SastaTravel | Travel More, Spend Less</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <a class="logo" href="#home"><span>Sasta</span><b>Travel</b><small>Travel More, Spend Less</small></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav id="nav">
+    <a class="active" href="#home">Home</a>
+    <a href="#destinations">India Tours</a>
+    <a href="#international">International Tours</a>
+    <a href="#packages">Packages</a>
+    <a href="#offers">Offers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions"><span class="phone">☎ +91 12345 67890</span><button class="login-btn" id="loginBtn">Login / Sign Up</button></div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="eyebrow">AFFORDABLE • SIMPLE • MEMORABLE</p>
+    <h1>Explore The World<br><em>At Low Cost</em></h1>
+    <p>Discover beautiful places in India and around the world with our best budget tour packages.</p>
+    <a class="primary-btn" href="#packages">Explore Now →</a>
+  </div>
+  <form class="search-box" id="searchForm">
+    <div class="tabs"><button type="button" class="tab active" data-type="all">All</button><button type="button" class="tab" data-type="india">India Tours</button><button type="button" class="tab" data-type="international">International Tours</button></div>
+    <div class="search-fields">
+      <label>Where to?<input id="destinationInput" list="places" placeholder="Search destinations"></label>
+      <datalist id="places"><option value="Delhi"><option value="Goa"><option value="Kashmir"><option value="Kerala"><option value="Bali"><option value="Dubai"><option value="Maldives"><option value="Singapore"><option value="Thailand"><option value="Switzerland"></datalist>
+      <label>Check In<input id="checkIn" type="date"></label>
+      <label>Check Out<input id="checkOut" type="date"></label>
+      <label>Travelers<select id="travelers"><option>1 Traveler</option><option>2 Travelers</option><option>3 Travelers</option><option>4+ Travelers</option></select></label>
+      <button class="search-btn" type="submit">⌕ Search</button>
+    </div>
+  </form>
+</section>
+
+<section class="section" id="destinations">
+  <div class="section-head"><div><p class="eyebrow">TOP DESTINATIONS</p><h2>Popular Destinations</h2><p>Handpicked places for your next adventure.</p></div><button class="outline-btn" data-scroll="#packages">View All Destinations</button></div>
+  <div class="cards destinations">
+    <article class="destination-card" data-country="india" data-name="Delhi"><img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=900&q=80"><div><span>India</span><h3>Delhi</h3><b>From ₹2,499</b></div></article>
+    <article class="destination-card" data-country="international" data-name="Maldives"><img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=80"><div><span>Maldives</span><h3>Maldives</h3><b>From ₹18,999</b></div></article>
+    <article class="destination-card" data-country="international" data-name="Switzerland"><img src="https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=900&q=80"><div><span>Europe</span><h3>Switzerland</h3><b>From ₹74,999</b></div></article>
+    <article class="destination-card" data-country="international" data-name="Dubai"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80"><div><span>UAE</span><h3>Dubai</h3><b>From ₹16,999</b></div></article>
+    <article class="destination-card" data-country="international" data-name="Thailand"><img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=900&q=80"><div><span>Asia</span><h3>Thailand</h3><b>From ₹12,999</b></div></article>
+  </div>
+</section>
+
+<section class="section soft" id="packages">
+  <div class="section-head"><div><p class="eyebrow">BEST PACKAGES</p><h2>Best Tour Packages</h2><p>Affordable packages for unforgettable experiences.</p></div><button class="outline-btn" id="allPackages">View All Packages</button></div>
+  <div class="cards package-grid" id="packageGrid">
+    <article class="package-card" data-type="india" data-name="Kashmir"><div class="pic"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=80"><b class="discount">20% OFF</b></div><div class="pkg-body"><h3>Kashmir Tour Package</h3><p>★ 5 Days / 4 Nights</p><div class="price">₹9,999 <del>₹12,499</del></div><button class="book-btn" data-package="Kashmir Tour Package">Book Now</button></div></article>
+    <article class="package-card" data-type="international" data-name="Bali"><div class="pic"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80"><b class="discount">15% OFF</b></div><div class="pkg-body"><h3>Bali Tour Package</h3><p>★ 6 Days / 5 Nights</p><div class="price">₹24,999 <del>₹29,400</del></div><button class="book-btn" data-package="Bali Tour Package">Book Now</button></div></article>
+    <article class="package-card" data-type="international" data-name="Singapore"><div class="pic"><img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=900&q=80"><b class="discount">10% OFF</b></div><div class="pkg-body"><h3>Singapore Tour Package</h3><p>★ 4 Days / 3 Nights</p><div class="price">₹28,999 <del>₹31,999</del></div><button class="book-btn" data-package="Singapore Tour Package">Book Now</button></div></article>
+    <article class="package-card" data-type="india" data-name="Kerala"><div class="pic"><img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=80"><b class="discount">15% OFF</b></div><div class="pkg-body"><h3>Kerala Tour Package</h3><p>★ 5 Days / 4 Nights</p><div class="price">₹8,999 <del>₹10,499</del></div><button class="book-btn" data-package="Kerala Tour Package">Book Now</button></div></article>
+  </div>
+  <p class="no-results" id="noResults">No matching packages found.</p>
+</section>
+
+<section class="benefits">
+  <div><strong>🏷</strong><h3>Best Price Guarantee</h3><p>Great value for your trip.</p></div>
+  <div><strong>🛡</strong><h3>Safe & Secure Booking</h3><p>Simple and secure reservations.</p></div>
+  <div><strong>🎧</strong><h3>24/7 Customer Support</h3><p>We're here whenever you need us.</p></div>
+  <div><strong>👍</strong><h3>Trusted by Travelers</h3><p>Made for happy travelers.</p></div>
+</section>
+
+<section class="cta" id="offers">
+  <div><p class="eyebrow">YOUR NEXT ADVENTURE AWAITS</p><h2>Ready to Start Your Journey?</h2><p>Book your dream trip and create unforgettable memories.</p></div>
+  <button class="primary-btn" id="planBtn">Plan Your Trip</button>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="footer-brand"><a class="logo light" href="#home"><span>Sasta</span><b>Travel</b><small>Travel More, Spend Less</small></a><p>Your trusted travel partner for affordable and memorable journeys across India and the world.</p></div>
+  <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#destinations">India Tours</a><a href="#packages">International Tours</a><a href="#packages">Packages</a><a href="#offers">Offers</a></div>
+  <div><h4>Top Destinations</h4><a href="#destinations">Manali</a><a href="#destinations">Goa</a><a href="#destinations">Kerala</a><a href="#destinations">Maldives</a><a href="#destinations">Dubai</a></div>
+  <div><h4>Support</h4><a href="#" data-modal="contact">Contact Us</a><a href="#" data-modal="faq">FAQs</a><a href="#" data-modal="privacy">Privacy Policy</a><a href="#" data-modal="terms">Terms & Conditions</a></div>
+  <div><h4>Contact Us</h4><p>☎ +91 12345 67890</p><p>✉ info@sastatravel.com</p><p>⌖ New Delhi, India</p></div>
+  <div class="copyright">© 2026 SastaTravel. All Rights Reserved.</div>
+</footer>
+
+<div class="modal" id="modal"><div class="modal-box"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+<script src="script.js"></script>
+</body>
+</html>
